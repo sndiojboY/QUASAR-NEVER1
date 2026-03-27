@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sndiojboY/QuasarRobloxScripts/refs/heads/main/Quasar.lua"))()
